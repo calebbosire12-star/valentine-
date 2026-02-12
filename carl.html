@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Proposal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(45deg, #ff69b4, #ff1493, #dc143c, #ff4500, #ffa500, #ffff00);
+            background-size: 400% 400%;
+            animation: gradientShift 4s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .flower {
+            position: absolute;
+            font-size: 3em;
+            animation: float 6s ease-in-out infinite;
+            opacity: 0.7;
+        }
+
+        .flower:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .flower:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+        .flower:nth-child(3) { bottom: 15%; left: 20%; animation-delay: 2s; }
+        .flower:nth-child(4) { bottom: 25%; right: 10%; animation-delay: 3s; }
+        .flower:nth-child(5) { top: 50%; left: 5%; animation-delay: 4s; }
+        .flower:nth-child(6) { top: 30%; right: 5%; animation-delay: 5s; }
+        .flower:nth-child(7) { top: 5%; left: 50%; animation-delay: 1.5s; }
+        .flower:nth-child(8) { bottom: 5%; left: 50%; animation-delay: 3.5s; }
+        .flower:nth-child(9) { top: 40%; left: 80%; animation-delay: 2.5s; }
+        .flower:nth-child(10) { bottom: 40%; right: 80%; animation-delay: 4.5s; }
+        .flower:nth-child(11) { top: 15%; left: 70%; animation-delay: 0.5s; }  /* For the first image */
+        .flower:nth-child(12) { bottom: 30%; left: 70%; animation-delay: 2s; }  /* For the second image */
+        .flower:nth-child(13) { top: 60%; right: 70%; animation-delay: 4s; }  /* For the third image */
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .message {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        #yes {
+            background: linear-gradient(45deg, #32cd32, #00ff00);
+            color: white;
+        }
+
+        #yes:hover {
+            transform: scale(1.1);
+        }
+
+        #no {
+            background: linear-gradient(45deg, #ff6347, #ff0000);
+            color: white;
+            position: relative;
+        }
+
+        #no:hover {
+            transform: translateX(0); /* Reset any transform */
+        }
+
+        .cry-message {
+            font-size: 1.2em;
+            font-style: italic;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .response {
+            margin-top: 20px;
+            font-size: 1.2em;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="flower">🌸</div>
+    <div class="flower">🌹</div>
+    <div class="flower">🌷</div>
+    <div class="flower">🌺</div>
+    <div class="flower">🌻</div>
+    <div class="flower">💐</div>
+    <div class="flower">🌼</div>
+    <div class="flower">🌸</div>
+    <div class="flower">🌹</div>
+    <div class="flower">🌷</div>
+    <!-- Added three pictures here -->
+    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Flower" class="flower">
+    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Rose" class="flower">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Cake" class="flower">
+
+    <div class="container">
+        <div class="message">
+            I’ve been thinking about how much I enjoy spending time with you and how easy it feels when we talk. You bring a kind of calm and happiness into my life that I really value, and honestly, I always look forward to moments with you.<br><br>
+            I like the way you think, the way you see things, and the way you make people around you feel comfortable especially me. Being around you just feels right. I won’t lie, you’ve become really important to me. I respect you, I enjoy you, and I feel good when I’m with you.<br><br>
+            I’d really like to spend Valentine’s Day with you and make it special for both of us.<br><br>
+            So will you be my Valentine Mrs Cheryl Bakhita?
+        </div>
+        <div class="buttons">
+            <button id="yes">Yes</button>
+            <button id="no">No</button>
+        </div>
+        <div class="cry-message">If you say no, I'll cry 😢</div>
+        <div class="response" id="response"></div>
+    </div>
+
+    <script>
+        const noButton = document.getElementById('no');
+        const yesButton = document.getElementById('yes');
+        const response = document.getElementById('response');
+
+        noButton.addEventListener('mouseover', () => {
+            const container = document.querySelector('.container');
+            const containerRect = container.getBoundingClientRect();
+            const buttonRect = noButton.getBoundingClientRect();
+
+            let newLeft = Math.random() * (containerRect.width - buttonRect.width);
+            let newTop = Math.random() * (containerRect.height - buttonRect.height);
+
+            // Ensure it doesn't go outside the container
+            newLeft = Math.max(0, Math.min(newLeft, containerRect.width - buttonRect.width));
+            newTop = Math.max(0, Math.min(newTop, containerRect.height - buttonRect.height));
+
+            noButton.style.position = 'absolute';
+            noButton.style.left = newLeft + 'px';
+            noButton.style.top = newTop + 'px';
+        });
+
+        yesButton.addEventListener('click', () => {
+            response.textContent = "Yay! Happy Valentine's Day! ❤️";
+            response.style.display = 'block';
+            noButton.style.display = 'none';
+        });
+
+        noButton.addEventListener('click', () => {
+            response.textContent = "Are you sure? Try again! 😏";
+            response.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
